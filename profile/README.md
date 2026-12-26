@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MixerCraft/MixerCraft/releases/latest"><img src="https://img.shields.io/github/v/release/MixerCraft/MixerCraft?label=download&style=for-the-badge&color=2f81f7" alt="Download the latest release"></a>
+  <a href="https://github.com/MixerCraft/MixerCraft/releases"><img src="https://img.shields.io/github/v/release/MixerCraft/MixerCraft?include_prereleases&label=download&style=for-the-badge&color=2f81f7" alt="Download MixerCraft"></a>
   <a href="https://mixercraft.github.io/"><img src="https://img.shields.io/badge/guides-website-0ea5e9?style=for-the-badge" alt="Website and guides"></a>
   <a href="https://discord.gg/85Wh8XFH9J"><img src="https://img.shields.io/badge/chat-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join our Discord"></a>
   <a href="https://ko-fi.com/christianjameswatkins"><img src="https://img.shields.io/badge/support-Ko--fi-ff5e5b?style=for-the-badge&logo=kofi&logoColor=white" alt="Support on Ko-fi"></a>
@@ -30,7 +30,7 @@ open source, portable and built for Windows 10 and 11.
 
 ## Get started
 
-1. **[Download](https://github.com/MixerCraft/MixerCraft/releases/latest)** the Windows zip.
+1. **[Download](https://github.com/MixerCraft/MixerCraft/releases)** the Windows zip.
 2. Unzip it anywhere you can write to and run `MixerCraft.exe`. There is no installer.
 3. Follow **[your first mix](https://mixercraft.github.io/tutorials/first-mix/)**.
 
